@@ -13,7 +13,7 @@ export function Footer() {
             <span className="font-headline font-bold text-2xl">Palace Hub</span>
           </div>
           <p className="text-muted-foreground text-sm leading-relaxed">
-            The heart of Chittoor's business excellence. From our roots in traditional tea stalls to a diversified business empire, VJ Palace Hub stands for quality, legacy, and trust.
+            The heart of CHITHODE's business excellence. From our roots in traditional tea stalls to a diversified business empire, VJ Palace Hub stands for quality, legacy, and trust.
           </p>
           <div className="flex space-x-4">
             <Link href="#" className="p-2 bg-muted rounded-full hover:bg-accent transition-colors">
@@ -55,7 +55,7 @@ export function Footer() {
           <ul className="space-y-4 text-sm text-muted-foreground">
             <li className="flex items-start space-x-3">
               <MapPin size={18} className="text-accent shrink-0 mt-0.5" />
-              <span>Main Road, Chittoor, Andhra Pradesh - 517001</span>
+              <span>Main Road, CHITHODE, Tamil Nadu - 638102</span>
             </li>
             <li className="flex items-center space-x-3">
               <Phone size={18} className="text-accent shrink-0" />

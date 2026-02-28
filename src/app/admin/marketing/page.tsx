@@ -21,8 +21,8 @@ export default function MarketingToolPage() {
     businessName: "VJ Tea Shop",
     contentType: "slogan",
     productServiceDescription: "",
-    targetAudience: "Families in Chittoor",
-    location: "Chittoor, Andhra Pradesh",
+    targetAudience: "Families in CHITHODE",
+    location: "CHITHODE, Tamil Nadu",
     currentOfferings: "",
   });
 

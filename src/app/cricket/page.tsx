@@ -36,7 +36,7 @@ export default function CricketPage() {
             VJ <span className="text-accent">Cricket</span> Shop
           </h1>
           <p className="text-2xl md:text-3xl font-bold text-accent tracking-widest uppercase italic">
-            Fueling Chittoor's Champions
+            Fueling CHITHODE's Champions
           </p>
           <div className="pt-4">
             <Button size="lg" className="bg-accent text-background hover:bg-white h-16 px-12 text-xl font-black uppercase italic tracking-widest shadow-[0_0_30px_rgba(124,209,232,0.4)]" asChild>
@@ -55,7 +55,7 @@ export default function CricketPage() {
               <Badge className="bg-accent text-background font-bold px-4 py-1.5">OFFICIAL PARTNER</Badge>
               <h2 className="font-headline font-bold text-4xl">Local Cricket Academy Tie-ups</h2>
               <p className="text-xl text-muted-foreground leading-relaxed">
-                We are proud to be the exclusive equipment partner for major cricket academies in the Chittoor district. Special discounts available for academy students and professional club members.
+                We are proud to be the exclusive equipment partner for major cricket academies in the CHITHODE region. Special discounts available for academy students and professional club members.
               </p>
               <div className="flex gap-4">
                 <Button className="bg-primary text-white">Partner with Us</Button>

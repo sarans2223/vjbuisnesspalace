@@ -18,7 +18,7 @@ import { cn } from "@/lib/utils";
 const businesses = [
   {
     title: "VJ Tea Shop",
-    description: "Traditional Chittoor flavors meets modern brewing techniques.",
+    description: "Traditional CHITHODE flavors meets modern brewing techniques.",
     icon: Coffee,
     href: "/tea-shop",
     color: "bg-amber-500/10 text-amber-500",
@@ -78,7 +78,7 @@ export default function Home() {
             The Palace of <span className="text-accent italic">Excellence</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-10 max-w-3xl mx-auto">
-            Chittoor's premier multi-business portal, bringing together tradition, quality, and modern sophistication under one grand roof.
+            CHITHODE's premier multi-business portal, bringing together tradition, quality, and modern sophistication under one grand roof.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button size="lg" className="bg-primary hover:bg-primary/90 text-white min-w-[200px] h-14 text-lg" asChild>
@@ -120,7 +120,7 @@ export default function Home() {
               From a Humble Tea Stall to a Business Empire
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Started as a small traditional tea shop in the heart of Chittoor, the VJ brand has grown through decades of unwavering commitment to quality and customer trust. What began with brewing the perfect cup of Kumbakonam Filter Coffee has now blossomed into a multi-faceted palace of businesses.
+              Started as a small traditional tea shop in the heart of CHITHODE, the VJ brand has grown through decades of unwavering commitment to quality and customer trust. What began with brewing the perfect cup of Kumbakonam Filter Coffee has now blossomed into a multi-faceted palace of businesses.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
               <div className="flex items-start space-x-4">

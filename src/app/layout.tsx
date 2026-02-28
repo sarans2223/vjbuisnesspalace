@@ -5,7 +5,7 @@ import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: 'VJ Marketing & Business Palace | VJ Palace Hub',
-  description: 'The premium multi-business portal of Chittoor. From traditional tea to a business empire.',
+  description: 'The premium multi-business portal of CHITHODE. From traditional tea to a business empire.',
 };
 
 export default function RootLayout({

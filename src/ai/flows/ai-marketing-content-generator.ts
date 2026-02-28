@@ -16,7 +16,7 @@ const AIMarketingContentGeneratorInputSchema = z.object({
   contentType: z.enum(['slogan', 'seo-description', 'daily-special', 'promotional-slogan']).describe('The type of marketing content to generate.'),
   productServiceDescription: z.string().describe('A description of the product or service to generate marketing content for, e.g., "South Indian Meals" or "Lemon Tea".'),
   targetAudience: z.string().optional().describe('The target audience for this marketing content (e.g., "families with young children", "local cricket enthusiasts").'),
-  location: z.string().optional().describe('The specific location for localized content (e.g., "Chittoor, Andhra Pradesh").'),
+  location: z.string().optional().describe('The specific location for localized content (e.g., "CHITHODE, Tamil Nadu").'),
   currentOfferings: z.string().optional().describe('A comma-separated list or description of current menu items or offerings, especially for daily specials. E.g., "Biryani, Dosa, Idli, Vada".'),
 });
 export type AIMarketingContentGeneratorInput = z.infer<typeof AIMarketingContentGeneratorInputSchema>;

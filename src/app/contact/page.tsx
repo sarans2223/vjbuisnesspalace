@@ -23,7 +23,7 @@ export default function ContactPage() {
           <div className="lg:col-span-4 space-y-8">
             <div className="grid grid-cols-1 gap-6">
               {[
-                { title: "Visit Us", details: "Main Road, Chittoor, Andhra Pradesh - 517001", icon: MapPin },
+                { title: "Visit Us", details: "Main Road, CHITHODE, Tamil Nadu - 638102", icon: MapPin },
                 { title: "Call Us", details: "+91 98765 43210", icon: Phone },
                 { title: "Email Us", details: "info@vjpalacehub.com", icon: Mail },
                 { title: "Hours", details: "Mon - Sun: 6:00 AM - 10:00 PM", icon: Clock },
@@ -44,7 +44,7 @@ export default function ContactPage() {
             
             <div className="aspect-square relative rounded-3xl overflow-hidden border-2 border-border grayscale hover:grayscale-0 transition-all duration-700">
                <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15545.986745166453!2d79.110292!3d13.217175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bad910403310931%3A0xc6d79e5d4e1169a8!2sChittoor%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1716300000000!5m2!1sen!2sin"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15655.234676518454!2d77.643673!3d11.414343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba9699f84852077%3A0x6a0f67c4e5e78322!2sChithode%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1716300000000!5m2!1sen!2sin"
                 width="100%" 
                 height="100%" 
                 style={{ border: 0 }} 

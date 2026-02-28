@@ -47,7 +47,7 @@ export default function RestaurantPage() {
             <span className="text-sm font-bold uppercase tracking-widest">Taste of Home</span>
           </div>
           <h1 className="font-headline font-bold text-6xl md:text-8xl">VJ Family Restaurant</h1>
-          <p className="text-xl md:text-2xl text-muted-foreground">Authentic recipes passed through generations, served with love in Chittoor.</p>
+          <p className="text-xl md:text-2xl text-muted-foreground">Authentic recipes passed through generations, served with love in CHITHODE.</p>
           <div className="pt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-accent text-background font-bold h-14 px-8 hover:bg-white" asChild>
               <Link href="/contact">Book a Table</Link>
@@ -81,7 +81,7 @@ export default function RestaurantPage() {
           {[
             { title: "Family Seating", desc: "Spacious and comfortable seating for large families.", icon: Users },
             { title: "Pure Ingredients", desc: "No artificial colors or preservatives. Just like home.", icon: Utensils },
-            { title: "Top Rated", desc: "Ranked Chittoor's #1 Family Restaurant on popular platforms.", icon: Star },
+            { title: "Top Rated", desc: "Ranked CHITHODE's #1 Family Restaurant on popular platforms.", icon: Star },
           ].map((f, i) => (
             <div key={i} className="bg-card p-8 rounded-2xl border border-border hover:border-accent/50 transition-colors">
               <f.icon className="text-accent mb-6" size={32} />

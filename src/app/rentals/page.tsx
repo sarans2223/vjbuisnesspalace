@@ -10,7 +10,7 @@ const properties = [
   {
     type: "Commercial",
     title: "Prime Retail Space - Main Road",
-    location: "Chittoor Center",
+    location: "CHITHODE Center",
     size: "1,200 sq.ft",
     features: ["Facing Main Road", "Parking Available", "High Visibility"],
     imageHint: "retail storefront commercial building"
@@ -18,7 +18,7 @@ const properties = [
   {
     type: "Residential",
     title: "Modern 3BHK Family Apartment",
-    location: "Reddy Colony, Chittoor",
+    location: "Reddy Colony, CHITHODE",
     size: "1,800 sq.ft",
     features: ["Semi-Furnished", "24/7 Water Supply", "Secure Gated Community"],
     imageHint: "luxury apartment exterior"
@@ -44,7 +44,7 @@ export default function RentalsPage() {
               VJ Rental <span className="text-accent">Places</span>
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed max-w-xl">
-              Finding the perfect space for your business or family is now easier. We manage high-quality properties across the most sought-after locations in Chittoor.
+              Finding the perfect space for your business or family is now easier. We manage high-quality properties across the most sought-after locations in CHITHODE.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" className="h-14 px-8 bg-accent text-background font-bold" asChild>
@@ -59,7 +59,7 @@ export default function RentalsPage() {
               alt="Rentals" 
               fill 
               className="object-cover" 
-              data-ai-hint="modern commercial building chittoor"
+              data-ai-hint="modern commercial building"
             />
           </div>
         </div>
@@ -88,7 +88,7 @@ export default function RentalsPage() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div className="space-y-2">
               <h2 className="font-headline font-bold text-4xl md:text-5xl">Featured Properties</h2>
-              <p className="text-muted-foreground text-lg">Recently added premium spaces in Chittoor.</p>
+              <p className="text-muted-foreground text-lg">Recently added premium spaces in CHITHODE.</p>
             </div>
             <div className="flex gap-2">
               <Button variant="outline" className="rounded-full">All</Button>

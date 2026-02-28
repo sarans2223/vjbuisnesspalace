@@ -38,7 +38,7 @@ export default function TeaShopPage() {
         </div>
         <div className="relative z-10 text-center px-4 max-w-4xl space-y-6">
           <Badge className="bg-accent text-background px-4 py-1.5 text-sm font-bold animate-bounce">
-            CHITTOOR'S FAVORITE
+            CHITHODE'S FAVORITE
           </Badge>
           <h1 className="font-headline font-bold text-5xl md:text-7xl">VJ Tea Shop</h1>
           <p className="text-xl md:text-2xl text-muted-foreground italic">
