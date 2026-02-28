@@ -24,8 +24,8 @@ export default function ContactPage() {
             <div className="grid grid-cols-1 gap-6">
               {[
                 { title: "Visit Us", details: "Main Road, CHITHODE, Tamil Nadu - 638102", icon: MapPin },
-                { title: "Call Us", details: "+91 98765 43210", icon: Phone },
-                { title: "Email Us", details: "info@vjpalacehub.com", icon: Mail },
+                { title: "Call Us", details: "+91 78069 46544", icon: Phone },
+                { title: "Email Us", details: "vjsundar8827@gmail.com", icon: Mail },
                 { title: "Hours", details: "Mon - Sun: 6:00 AM - 10:00 PM", icon: Clock },
               ].map((item, i) => (
                 <Card key={i} className="bg-card border-border hover:border-accent transition-colors">
