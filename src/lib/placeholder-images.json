@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-tea",
+      "description": "Premium tea preparation at VJ Tea Shop",
+      "imageUrl": "https://picsum.photos/seed/tea1/1920/1080",
+      "imageHint": "south indian tea stall"
+    },
+    {
+      "id": "hero-restaurant",
+      "description": "Authentic South Indian Meals at VJ Restaurant",
+      "imageUrl": "https://images.unsplash.com/photo-1589778655375-3e622a9fc91c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzb3V0aCUyMGluZGlhbiUyMHJlc3RhdXJhbnQlMjBmb29kfGVufDB8fHx8MTc3MjI2NTg4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "south indian restaurant food"
+    },
+    {
+      "id": "hero-textiles",
+      "description": "Elegant silk sarees and dhotis at VJ Textiles",
+      "imageUrl": "https://images.unsplash.com/photo-1737816473298-b76011905c28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaWxrJTIwc2FyZWVzJTIwdGV4dGlsZXN8ZW58MHx8fHwxNzcyMjY1ODg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk sarees textiles"
+    },
+    {
+      "id": "tea-menu-item",
+      "description": "Hot filter coffee in a brass tumbler",
+      "imageUrl": "https://images.unsplash.com/photo-1767395857513-43b2a3a3be2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmaWx0ZXIlMjBjb2ZmZWUlMjBicmFzc3xlbnwwfHx8fDE3NzIyNjU4ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "filter coffee brass"
+    },
+    {
+      "id": "property-card",
+      "description": "Commercial rental space in Chittoor",
+      "imageUrl": "https://images.unsplash.com/photo-1656646425099-6aa561edc809?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb21tZXJjaWFsJTIwcmVhbCUyMGVzdGF0ZSUyMGJ1aWxkaW5nfGVufDB8fHx8MTc3MjI2NTg4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "commercial real estate building"
+    },
+    {
+      "id": "cricket-kit",
+      "description": "Professional cricket bats and gear",
+      "imageUrl": "https://images.unsplash.com/photo-1663832371863-cce3a000aea7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjcmlja2V0JTIwZXF1aXBtZW50JTIwYmF0fGVufDB8fHx8MTc3MjI2NTg4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cricket equipment bat"
+    },
+    {
+      "id": "legacy-image",
+      "description": "Traditional tea stall origins",
+      "imageUrl": "https://images.unsplash.com/photo-1602887714834-0f098d3d0c43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvbGQlMjB0ZWElMjBzaG9wJTIwdHJhZGl0aW9ufGVufDB8fHx8MTc3MjI2NTg4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "old tea shop tradition"
+    }
+  ]
 }
